@@ -13,6 +13,7 @@
   <a href="https://github.com/vik101/Tessera/releases/latest"><img src="https://img.shields.io/github/v/release/vik101/Tessera?label=release" alt="Latest release"></a>
   <a href="https://github.com/vik101/Tessera/actions/workflows/tessera-build.yml"><img src="https://github.com/vik101/Tessera/actions/workflows/tessera-build.yml/badge.svg" alt="Build and real-window tests"></a>
   <img src="https://img.shields.io/badge/macOS-15%2B-blue" alt="macOS 15 or later">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-green" alt="MIT licence"></a>
 </p>
 
 <p align="center">
@@ -94,3 +95,7 @@ Tessera 3.0 is new and has one maintainer. Every push is built and tested on Git
 ## Contributing
 
 Bug reports and pull requests are welcome. See [Contributing](CONTRIBUTING.md) and [Developing Tessera](docs/development.md).
+
+## Licence
+
+[MIT](LICENSE): free to use, change and share, in any project, as long as you keep the copyright notice.

@@ -24,3 +24,7 @@ The docs in `docs/` are for people using Tessera, not for its code.
 - **Show shapes as pictures.** A layout, a flow or a before-and-after is a picture (`scripts/docs/images.py`) or a Mermaid diagram, not a paragraph.
 - **Tables for things to look up,** lists only for steps or parallel items.
 - **Check every fact against the code.** A wrong doc is worse than none.
+
+## Licence
+
+Tessera is under the [MIT licence](LICENSE). By sending a pull request, you agree your work is shared under it too.
