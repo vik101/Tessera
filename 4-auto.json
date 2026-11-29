@@ -1,0 +1,59 @@
++ 20:57:24 local secs=10
++ 20:57:24 shift
++ 20:57:24 perl -e 'alarm shift; exec @ARGV' 10 /Applications/Tessera.app/Contents/Resources/bin/tessera list-windows --json
+[
+  {
+    "app-bundle-id" : "com.apple.Terminal",
+    "app-name" : "Terminal",
+    "app-pid" : 2892,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : true,
+    "frame" : [
+      966,
+      546,
+      940,
+      514
+    ],
+    "state" : "tiled",
+    "window-id" : 80,
+    "window-title" : "runner — tessera — tessera.command — 129×31"
+  },
+  {
+    "app-bundle-id" : "com.apple.finder",
+    "app-name" : "Finder",
+    "app-pid" : 1507,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      966,
+      45,
+      940,
+      489
+    ],
+    "state" : "tiled",
+    "window-id" : 75,
+    "window-title" : "Applications"
+  },
+  {
+    "app-bundle-id" : "com.apple.TextEdit",
+    "app-name" : "TextEdit",
+    "app-pid" : 2490,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      14,
+      45,
+      940,
+      1021
+    ],
+    "state" : "tiled",
+    "window-id" : 65,
+    "window-title" : "Launch week.rtf"
+  }
+]
