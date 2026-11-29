@@ -6,28 +6,25 @@ You need macOS 15 or later, on an Apple silicon or Intel Mac.
 
 ## 1. Install
 
-**With Homebrew** (this also installs the `tessera` command line tool):
+Tessera installs with [Homebrew](https://brew.sh). This also installs the `tessera` command line tool:
 
 ```bash
 brew tap vik101/tessera https://github.com/vik101/Tessera
 brew install --cask vik101/tessera/tessera
 ```
 
-**Or by hand:** download `Tessera.zip` from the [latest release](https://github.com/vik101/Tessera/releases/latest), unzip it, and drag **Tessera** into **Applications**.
+Why only Homebrew? Apple hasn't notarized (checked) Tessera, so macOS would block a copy you download yourself. Homebrew clears that block when it installs Tessera.
 
 ## 2. Open it and allow Accessibility
 
 ```mermaid
 flowchart LR
-    A["Open Tessera"] --> B{"macOS says it<br/>can't check the app?"}
-    B -- yes --> C["System Settings ›<br/>Privacy & Security ›<br/>Open Anyway"]
-    B -- no --> D
-    C --> D["Tessera asks for<br/>Accessibility"]
+    A["Open Tessera"] --> D["Tessera asks for<br/>Accessibility"]
     D --> E["Open System Settings,<br/>turn Tessera on"]
     E --> F["The window closes:<br/>you're done"]
 ```
 
-1. **Open Tessera.** If you downloaded it by hand, macOS may say it can't check the app, because Apple hasn't checked it (it isn't notarized). Open **System Settings › Privacy & Security**, scroll down, and click **Open Anyway**. Homebrew installs skip this step.
+1. **Open Tessera** from Applications or Spotlight.
 2. **Allow Accessibility.** This is how every window manager moves windows. Tessera shows this window. Click **Open System Settings** and turn Tessera on. The window closes by itself once it works.
 
 <p align="center"><img src="images/permission.png" alt="Tessera's permission window, with its three steps" width="480"></p>
@@ -78,7 +75,7 @@ Settings is one page: General, Snapping, Auto-Tile, Focus and Look, Config File 
 
 ## Updates
 
-If the menu shows **Check for Updates…**, Tessera updates itself: it checks once a day and asks before installing. Otherwise, update with `brew reinstall --cask vik101/tessera/tessera` (the cask always fetches the newest release), or download the new zip from [Releases](https://github.com/vik101/Tessera/releases). [What's new](../CHANGELOG.md) lists every version.
+If the menu shows **Check for Updates…**, Tessera updates itself: it checks once a day and asks before installing. Otherwise, update with `brew reinstall --cask vik101/tessera/tessera` (the cask always fetches the newest release). [What's new](../CHANGELOG.md) lists every version.
 
 ---
 

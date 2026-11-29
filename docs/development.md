@@ -137,10 +137,10 @@ Only a commit whose title starts with `Tessera <VERSION>` publishes, and only wh
 | Key | What it does | Without it |
 | --- | --- | --- |
 | Tessera Signing certificate | Releases keep the Accessibility permission when they update | Ad-hoc signing: macOS asks for Accessibility again after every update |
-| Sparkle update key | Releases carry a signed `appcast.xml`, so installed copies update themselves | No auto-update; people download new versions by hand |
-| Apple Developer ID (optional, paid) | Releases are notarized, so macOS opens the first download without a warning | macOS warns on the first open; Homebrew removes the warning for you |
+| Sparkle update key | Releases carry a signed `appcast.xml`, so installed copies update themselves | No auto-update; people update with `brew reinstall` |
+| Apple Developer ID (optional, paid) | Releases are notarized, so macOS opens a download without a warning | macOS blocks a download; Homebrew's cask clears the block |
 
-For a Developer ID, add the secrets listed at the top of `setup-release-keys.sh`. The release job notarizes when they exist.
+Tessera has no Developer ID on purpose, so Homebrew is the only install route. The cask's `postflight_steps` clears macOS's "downloaded from the internet" mark, and the signing test checks on every push that this still works with the newest Homebrew and that Homebrew prints no deprecation warnings. If you add a Developer ID later, add the secrets listed at the top of `setup-release-keys.sh`: the release job notarizes when they exist.
 
 `signing` in `tessera-build.yml` proves this pipeline on every push with throwaway keys. It checks that an update signed with the same certificate keeps Accessibility, an ad-hoc update loses it, and the appcast's signature matches the download. Results go to the `tessera-ci-signing` branch.
 

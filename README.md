@@ -46,14 +46,14 @@
 
 ## Install
 
-Needs macOS 15 or later.
+Needs macOS 15 or later and [Homebrew](https://brew.sh).
 
 ```bash
 brew tap vik101/tessera https://github.com/vik101/Tessera
 brew install --cask vik101/tessera/tessera
 ```
 
-Or download `Tessera.zip` from the [latest release](https://github.com/vik101/Tessera/releases/latest) and drag **Tessera** into **Applications**. It isn't notarized by Apple yet, so the first time, macOS asks you to allow it in **System Settings › Privacy & Security**. [Getting started](docs/getting-started.md) walks you through it.
+This also installs the `tessera` command line tool. [Getting started](docs/getting-started.md) walks you through the first five minutes.
 
 ## Try it in a minute
 
@@ -90,7 +90,7 @@ Tessera reads Rectangle's links, AeroSpace's config and commands, and Spacetile'
 
 ## Status
 
-Tessera 3.0 is new and has one maintainer. Every push is built and tested on GitHub's Macs, on macOS 15 and macOS 26: unit tests, then about 880 checks that press real keys and drag real windows. Two limits to know: releases aren't notarized by Apple yet, and Tessera uses private macOS calls to read desktops (as yabai and Amethyst do), which a macOS update could change.
+Tessera 3.0 is new and has one maintainer. Every push is built and tested on GitHub's Macs, on macOS 15 and macOS 26: unit tests, then about 880 checks that press real keys and drag real windows. Two limits to know: Apple hasn't notarized (checked) Tessera, which is why it installs through Homebrew, and Tessera uses private macOS calls to read desktops (as yabai and Amethyst do), which a macOS update could change.
 
 ## Contributing
 

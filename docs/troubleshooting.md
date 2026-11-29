@@ -8,7 +8,7 @@ Find what you see in the left column. Most fixes take one click.
 | --- | --- |
 | Keys do nothing | Quit Rectangle, Magnet or Spectacle: only one app can own a key. Then open Tessera's menu: a ⚠︎ line means a permission is missing or another app has the key. |
 | Nothing moves after an update | macOS kept Tessera's old permission. Menu › **Allow Accessibility Access…** › **Clear the Old Entry**, then turn Tessera on again. |
-| macOS won't open a downloaded copy | It isn't notarized (checked by Apple). **System Settings › Privacy & Security › Open Anyway**, or install with Homebrew. |
+| macOS says it can't check Tessera | Apple hasn't notarized (checked) it, so install it with Homebrew, which clears this: `brew reinstall --cask vik101/tessera/tessera`. Or click **System Settings › Privacy & Security › Open Anyway**. |
 | A key in the config file does nothing | Open the menu: a ⚠︎ line names any key another app already uses. `tessera config` lists the file's problems by line. |
 | `tessera` says Tessera isn't running | Open Tessera. The tool needs Tessera 3.0 or later. |
 | `tessera: command not found` | Menu › **Config and Command Line › Install Command Line Tool…**, then open a new Terminal window. |

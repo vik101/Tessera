@@ -17,10 +17,10 @@ cask "tessera" do
   app "Tessera.app"
   binary "#{appdir}/Tessera.app/Contents/Resources/bin/tessera"
 
-  # Tessera isn't notarized by Apple yet, so macOS would refuse to open a download.
-  # Remove this once releases are notarized.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Tessera.app"]
+  # Tessera isn't notarized by Apple, so macOS would refuse to open a download.
+  # Homebrew installs it, so Homebrew clears the "downloaded from the internet" mark.
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Tessera.app"]
   end
 
   uninstall quit: "com.vikram.Tessera"

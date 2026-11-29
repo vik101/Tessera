@@ -155,27 +155,49 @@ else
 fi
 [[ -d "$SRC/Contents/Frameworks/Sparkle.framework" ]] && result "PASS Sparkle.framework is inside the app" || result "FAIL Sparkle.framework missing from the app"
 
-# --- Homebrew: tap this repo the way the README says, then install the latest release.
+# --- Homebrew is the only way to install Tessera. Run the README's two commands exactly (no `brew trust`
+# first: installing the full name vik101/tessera/tessera must trust it by itself), on this commit's cask.
 if command -v brew >/dev/null; then
-  { brew --version; brew trust --help; brew tap --help | grep -i -A2 trust; } > "$OUT/homebrew.txt" 2>&1
+  brew --version > "$OUT/homebrew.txt" 2>&1
   brew untap vik101/tessera >/dev/null 2>&1
+  # Start from no trust, like a new user (only on CI: on your Mac this would forget your own choices).
+  [[ -n "${CI:-}" ]] && rm -f ~/.homebrew/trust.json "${XDG_CONFIG_HOME:-/nonexistent}/homebrew/trust.json"
   if limit 300 brew tap vik101/tessera "$PWD" >> "$OUT/homebrew.txt" 2>&1; then
     result "PASS Homebrew taps the repo"
   else
     result "FAIL Homebrew can't tap the repo ($(tail -1 "$OUT/homebrew.txt"))"
   fi
-  limit 60 brew trust vik101/tessera >> "$OUT/homebrew.txt" 2>&1 || true
-  limit 120 brew style --cask vik101/tessera/tessera >> "$OUT/homebrew.txt" 2>&1 \
-    && result "PASS the cask passes brew style" || result "WARN brew style has notes on the cask (see homebrew.txt)"
   if limit 20 curl -fsIL -o /dev/null "https://github.com/vik101/Tessera/releases/latest/download/Tessera.zip"; then
     pkill -x Tessera; sudo rm -rf /Applications/Tessera.app
-    if limit 600 brew install --cask vik101/tessera/tessera >> "$OUT/homebrew.txt" 2>&1 && [[ -d /Applications/Tessera.app ]]; then
+    limit 600 brew install --cask vik101/tessera/tessera > "$WORK/brew-install.txt" 2>&1
+    installed=$?
+    cat "$WORK/brew-install.txt" >> "$OUT/homebrew.txt"
+    if [[ $installed == 0 && -d /Applications/Tessera.app ]]; then
       result "PASS brew install --cask puts Tessera in Applications"
+      # Homebrew marks the download as "from the internet". The cask's step must clear that from the app,
+      # or macOS refuses to open it (it isn't notarized).
+      cached=$(brew --cache --cask vik101/tessera/tessera 2>/dev/null)
+      if [[ -n "$cached" ]] && xattr -p com.apple.quarantine "$cached" >/dev/null 2>&1; then
+        result "PASS Homebrew marked the download as from the internet (so the next check means something)"
+      else
+        result "WARN the download wasn't marked as from the internet, so the next check proves less"
+      fi
       xattr -p com.apple.quarantine /Applications/Tessera.app >/dev/null 2>&1 \
-        && result "FAIL the installed app is still quarantined" || result "PASS the installed app opens without the download warning"
+        && result "FAIL the installed app is still marked, so macOS would refuse to open it" \
+        || result "PASS the installed app opens without the download warning"
+      [[ -x /Applications/Tessera.app/Contents/Resources/bin/tessera ]] && command -v tessera >/dev/null \
+        && result "PASS brew install puts the tessera command on the PATH" || result "FAIL the tessera command isn't on the PATH"
+      # A deprecation today is a broken install after a later Homebrew update: catch it early.
+      if grep -qi "deprecated" "$WORK/brew-install.txt"; then
+        result "FAIL Homebrew says the cask uses something deprecated ($(grep -i -m1 deprecated "$WORK/brew-install.txt" | cut -c1-160))"
+      else
+        result "PASS Homebrew has no deprecation warnings for the cask"
+      fi
+      limit 120 brew style --cask vik101/tessera/tessera >> "$OUT/homebrew.txt" 2>&1 \
+        && result "PASS the cask passes brew style" || result "WARN brew style has notes on the cask (see homebrew.txt)"
       limit 120 brew uninstall --cask vik101/tessera/tessera >> "$OUT/homebrew.txt" 2>&1
     else
-      result "FAIL brew install --cask failed ($(tail -1 "$OUT/homebrew.txt"))"
+      result "FAIL brew install --cask failed ($(tail -1 "$WORK/brew-install.txt"))"
     fi
   else
     result "WARN no GitHub release yet, so the Homebrew install wasn't tried"

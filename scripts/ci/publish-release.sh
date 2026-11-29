@@ -59,7 +59,7 @@ python3 - "$VERSION" > "$DIST/notes.md" <<'PY'
 import re, sys
 text = open("CHANGELOG.md", encoding="utf-8").read()
 m = re.search(rf"^## {re.escape(sys.argv[1])}\b.*?$(.*?)(?=^## |\Z)", text, re.S | re.M)
-print((m.group(1).strip() if m else "") + "\n\nInstall: unzip, move Tessera to Applications, open it. Or with Homebrew:\n\n"
+print((m.group(1).strip() if m else "") + "\n\nInstall with Homebrew (Tessera isn't notarized, so macOS blocks the zip on its own):\n\n"
       "```\nbrew tap vik101/tessera https://github.com/vik101/Tessera\nbrew install --cask vik101/tessera/tessera\n```")
 PY
 
