@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tessera</title>
+    <item>
+      <title>Tessera 9.9.9</title>
+      <pubDate>Sun, 29 Nov 2026 17:29:49 GMT</pubDate>
+      <sparkle:version>999</sparkle:version>
+      <sparkle:shortVersionString>9.9.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[]]></description>
+      <enclosure url="https://example.invalid/Tessera.zip" type="application/octet-stream"
+                 sparkle:edSignature="UV4QhzUFjwaFMKxlp7QzYQPl+2Sn9giIuYzZawNoD6x6OI1LkQnfdhm8xigRyjWmYOqtIUZtT3CgeQpF6Ux7Cg==" length="3323882"/>
+    </item>
+  </channel>
+</rss>

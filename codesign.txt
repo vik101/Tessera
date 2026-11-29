@@ -1,0 +1,112 @@
+++ 17:29:17 local fw=/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc: replacing existing signature
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc: replacing existing signature
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate: replacing existing signature
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app: replacing existing signature
+++ 17:29:17 codesign --force --timestamp=none --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/Frameworks/Sparkle.framework: replacing existing signature
+++ 17:29:17 codesign --force --timestamp=none --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app: replacing existing signature
+++ 17:29:17 echo '== build 101'
+== build 101
+++ 17:29:17 codesign -dv --verbose=2 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/MacOS/Tessera
+Identifier=com.vikram.Tessera
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=39115 flags=0x0(none) hashes=1216+3 location=embedded
+Signature size=1631
+Authority=Tessera Signing
+Signed Time=Nov 29, 2026 at 5:29:17 PM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=13 files=3
+Internal requirements count=1 size=96
+++ 17:29:17 codesign -d -r- /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v101/Tessera.app/Contents/MacOS/Tessera
+designated => identifier "com.vikram.Tessera" and certificate leaf = H"695e32bc385d90ca80a3172c81d89445b7fd9ef5"
+++ 17:29:17 local fw=/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc: replacing existing signature
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc: replacing existing signature
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate: replacing existing signature
+++ 17:29:17 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:17 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app ]]
+++ 17:29:17 codesign --force --timestamp=none --preserve-metadata=entitlements --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app: replacing existing signature
+++ 17:29:17 codesign --force --timestamp=none --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/Frameworks/Sparkle.framework: replacing existing signature
+++ 17:29:17 codesign --force --timestamp=none --sign 695E32BC385D90CA80A3172C81D89445B7FD9EF5 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app: replacing existing signature
+++ 17:29:17 echo '== build 102'
+== build 102
+++ 17:29:17 codesign -dv --verbose=2 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/MacOS/Tessera
+Identifier=com.vikram.Tessera
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=39115 flags=0x0(none) hashes=1216+3 location=embedded
+Signature size=1631
+Authority=Tessera Signing
+Signed Time=Nov 29, 2026 at 5:29:17 PM
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=13 files=3
+Internal requirements count=1 size=96
+++ 17:29:17 codesign -d -r- /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v102/Tessera.app/Contents/MacOS/Tessera
+designated => identifier "com.vikram.Tessera" and certificate leaf = H"695e32bc385d90ca80a3172c81d89445b7fd9ef5"
+++ 17:29:18 local fw=/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework
+++ 17:29:18 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:18 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc ]]
+++ 17:29:18 codesign --force --timestamp=none --preserve-metadata=entitlements --sign - /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Installer.xpc: replacing existing signature
+++ 17:29:18 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:18 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc ]]
+++ 17:29:18 codesign --force --timestamp=none --preserve-metadata=entitlements --sign - /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/XPCServices/Downloader.xpc: replacing existing signature
+++ 17:29:18 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:18 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate ]]
+++ 17:29:18 codesign --force --timestamp=none --preserve-metadata=entitlements --sign - /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Autoupdate: replacing existing signature
+++ 17:29:18 for helper in '"$fw/Versions/B/XPCServices/Installer.xpc"' '"$fw/Versions/B/XPCServices/Downloader.xpc"' '"$fw/Versions/B/Autoupdate"' '"$fw/Versions/B/Updater.app"'
+++ 17:29:18 [[ -e /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app ]]
+++ 17:29:18 codesign --force --timestamp=none --preserve-metadata=entitlements --sign - /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework/Versions/B/Updater.app: replacing existing signature
+++ 17:29:18 codesign --force --timestamp=none --sign - /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/Frameworks/Sparkle.framework: replacing existing signature
+++ 17:29:18 codesign --force --timestamp=none --sign - /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app
+/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app: replacing existing signature
+++ 17:29:18 echo '== build 103'
+== build 103
+++ 17:29:18 codesign -dv --verbose=2 /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/MacOS/Tessera
+Identifier=com.vikram.Tessera
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=39115 flags=0x2(adhoc) hashes=1216+3 location=embedded
+Signature=adhoc
+Info.plist entries=21
+TeamIdentifier=not set
+Sealed Resources version=2 rules=13 files=3
+Internal requirements count=0 size=12
+++ 17:29:18 codesign -d -r- /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app
+Executable=/private/var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/T/tmp.2VHFu0gfh3/v103/Tessera.app/Contents/MacOS/Tessera
+# designated => cdhash H"ab6db840389605a85ebefbf26631e480dfa07fa3"
