@@ -1,0 +1,83 @@
+Fetching https://github.com/sparkle-project/Sparkle
+[1/44668] Fetching sparkle
+Fetched https://github.com/sparkle-project/Sparkle from cache (3.04s)
+Computing version for https://github.com/sparkle-project/Sparkle
+Computed https://github.com/sparkle-project/Sparkle at 2.10.1 (9.66s)
+Creating working copy for https://github.com/sparkle-project/Sparkle
+Working copy of https://github.com/sparkle-project/Sparkle resolved at 2.10.1
+Downloading binary artifact https://github.com/sparkle-project/Sparkle/releases/download/2.10.1/Sparkle-for-Swift-Package-Manager.zip
+[32750/10197413] Downloading https://github.com/sparkle-project/Sparkle/releases/download/2.10.1/Sparkle-for-Swift-Package-Manager.zip
+Downloaded https://github.com/sparkle-project/Sparkle/releases/download/2.10.1/Sparkle-for-Swift-Package-Manager.zip (0.77s)
+Building for debugging...
+[0/13] Write sources
+[0/13] Write Tessera-entitlement.plist
+[0/13] Write TesseraCLI-entitlement.plist
+[5/13] Copying Sparkle.framework
+[6/13] Write swift-version--79AA4F9932D1E87A.txt
+[8/28] Compiling TesseraCore AppRule.swift
+[9/28] Compiling TesseraCore SettingsFile.swift
+[10/28] Compiling TesseraCore Setup.swift
+[11/28] Compiling TesseraCore URLCommand.swift
+[12/28] Compiling TesseraCore CommandHelp.swift
+[13/28] Compiling TesseraCore TextCommand.swift
+[14/28] Compiling TesseraCore Wire.swift
+[15/28] Compiling TesseraCore KeyNotation.swift
+[16/28] Compiling TesseraCore TOML.swift
+[17/28] Compiling TesseraCore TesseraConfig.swift
+[18/28] Compiling TesseraCore Geometry.swift
+[19/28] Compiling TesseraCore Commands.swift
+[20/28] Compiling TesseraCore KeyCombo.swift
+[21/28] Compiling TesseraCore Arrange.swift
+[22/28] Emitting module TesseraCore
+[23/35] Compiling TesseraCore Navigation.swift
+[24/35] Compiling TesseraCore SnapAction.swift
+[25/35] Compiling TesseraCore SnapCalculator.swift
+[26/35] Compiling TesseraCore FrontWindows.swift
+[27/35] Compiling TesseraCore TilePlanner.swift
+[28/35] Compiling TesseraCore TileSizes.swift
+[29/35] Compiling TesseraCore TileTree.swift
+[30/62] Emitting module TesseraCLI
+[31/62] Compiling TesseraCLI main.swift
+[31/62] Write Objects.LinkFileList
+[32/62] Linking TesseraCLI
+[33/62] Applying TesseraCLI
+[35/62] Emitting module Tessera
+[36/62] Compiling Tessera Events.swift
+[37/62] Compiling Tessera QueryRunner.swift
+[38/62] Compiling Tessera HotKeyCenter.swift
+[39/62] Compiling Tessera Shortcuts.swift
+[40/62] Compiling Tessera Arranger.swift
+[41/62] Compiling Tessera DragSnapper.swift
+[42/62] Compiling Tessera MouseFeatures.swift
+[43/62] Compiling Tessera SnapController.swift
+[44/62] Compiling Tessera Support.swift
+[45/62] Compiling Tessera AutoTiler.swift
+[46/62] Compiling Tessera Decorations.swift
+[47/62] Compiling Tessera Overlays.swift
+[48/62] Compiling Tessera AXElement.swift
+[49/62] Compiling Tessera AXObserverHub.swift
+[50/62] Compiling Tessera Automation.swift
+[51/62] Compiling Tessera ConfigStore.swift
+[52/62] Compiling Tessera Settings.swift
+[53/62] Compiling Tessera Setups.swift
+[54/62] Compiling Tessera TesseraApp.swift
+[55/62] Compiling Tessera TestHooks.swift
+[56/62] Compiling Tessera Updater.swift
+[57/62] Compiling Tessera CommandLineTool.swift
+[58/62] Compiling Tessera CommandRunner.swift
+[59/62] Compiling Tessera CommandServer.swift
+[60/73] Compiling Tessera PermissionWindow.swift
+[61/73] Compiling Tessera SettingsWindow.swift
+[62/73] Compiling Tessera StatusMenu.swift
+[63/73] Compiling Tessera WindowPicker.swift
+[64/73] Compiling Tessera Desktops.swift
+[65/73] Compiling Tessera KeyboardMoves.swift
+[66/73] Compiling Tessera Screens.swift
+[67/73] Compiling Tessera Spaces.swift
+[68/73] Compiling Tessera WindowActions.swift
+[69/73] Compiling Tessera WindowMover.swift
+[70/73] Compiling Tessera WindowRegistry.swift
+[70/73] Write Objects.LinkFileList
+[71/73] Linking Tessera
+[72/73] Applying Tessera
+Build complete! (35.40s)

@@ -1,0 +1,1 @@
+not a release commit (Docs: Homebrew is the only install route; the cask uses postflight_steps, and CI runs the README's install exactly)
