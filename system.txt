@@ -1,0 +1,6 @@
++ 17:55:07 sw_vers
+ProductName:		macOS
+ProductVersion:		15.8.2
+BuildVersion:		24H232
++ 17:55:07 uname -m
+arm64
