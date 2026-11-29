@@ -94,7 +94,7 @@ chmod +x "$WORK/tessera.command"
 swiftc -O scripts/ci/hero/press-button.swift -o /tmp/press-button 2> "$OUT/press-button-build.txt"
 swiftc -O scripts/ci/keys.swift -o /tmp/keys 2> "$OUT/keys-build.txt"
 major=$(sw_vers -productVersion | cut -d. -f1)
-readme="https://github.com/vik101/Tessera"
+readme="https://github.com/vik101/Tessera/blob/main/README.md"   # the README itself: icon, name, tagline
 # Wikipedia sometimes turns GitHub's test Macs away ("Too many requests"); then show Tessera's own docs.
 second="https://en.wikipedia.org/wiki/Tessellation"
 [[ "$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 (Macintosh)' "$second")" == 200 ]] \
