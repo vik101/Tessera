@@ -86,19 +86,29 @@ printf '\033]0;tessera\007'
 while true; do
   out=\$( { printf '~ %% tessera list-desktops\n'; tessera list-desktops; printf '\n~ %% tessera list-windows --format "%%{state}  %%{app-name}"\n'; tessera list-windows --format '%{state}  %{app-name}'; printf '\n~ %% '; } 2>&1 )
   clear; printf '%s' "\$out"
-  sleep 2
+  read -r -t 2 _ || true   # waits on the keyboard, so the title shows no "sleep"
 done
 COMMAND
 chmod +x "$WORK/tessera.command"
 
-# Safari first, with time to load: a big page in a brand-new Safari can take a while.
-limit 30 open -a Safari "https://github.com/vik101/Tessera"; sleep 15
-shot 1-safari
-if [[ -d "/Applications/Google Chrome.app" ]]; then
-  limit 30 open -na "Google Chrome" --args --no-first-run --no-default-browser-check --new-window "https://en.wikipedia.org/wiki/Tessellation"; sleep 8
-fi
+swiftc -O scripts/ci/hero/press-button.swift -o /tmp/press-button 2> "$OUT/press-button-build.txt"
+swiftc -O scripts/ci/keys.swift -o /tmp/keys 2> "$OUT/keys-build.txt"
+major=$(sw_vers -productVersion | cut -d. -f1)
+readme="https://github.com/vik101/Tessera"
+# Wikipedia sometimes turns GitHub's test Macs away ("Too many requests"); then show Tessera's own docs.
+second="https://en.wikipedia.org/wiki/Tessellation"
+[[ "$(curl -s -o /dev/null -w '%{http_code}' -A 'Mozilla/5.0 (Macintosh)' "$second")" == 200 ]] \
+  || second="https://github.com/vik101/Tessera/blob/main/docs/auto-tile.md"
+echo "second page: $second" > "$OUT/pages.txt"
+chrome() { limit 30 open -na "Google Chrome" --args --no-first-run --no-default-browser-check --new-window "$1"; sleep 8; }
+# Safari draws nothing on GitHub's macOS 26 Macs (it does on 15), so there Chrome shows both pages.
+if (( major >= 26 )); then chrome "$readme"; else limit 30 open -a Safari "$readme"; sleep 15; fi
+shot 1-first-page
+[[ -d "/Applications/Google Chrome.app" ]] && chrome "$second"
 limit 30 open -a TextEdit "$WORK/Launch week.rtf"; sleep 3
+/tmp/keys activate com.apple.TextEdit; sleep 1; /tmp/keys press cmd 0x0F; sleep 1   # ⌘R hides the ruler
 limit 30 open -a Calendar; sleep 6
+/tmp/press-button com.apple.iCal Continue >> "$OUT/pages.txt" 2>&1; sleep 2
 limit 30 open /System/Applications; sleep 3
 limit 30 open -a Terminal "$WORK/tessera.command"; sleep 10
 shot 6-auto
