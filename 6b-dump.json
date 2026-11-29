@@ -1,0 +1,339 @@
+{
+  "autoTile" : {
+    "crowded" : [
+
+    ],
+    "currentLayouts" : {
+      "0-0-305419896" : "auto",
+      "32341-2-66" : "grid"
+    },
+    "currentSpaces" : [
+      "2:15",
+      "1:1"
+    ],
+    "desktops" : [
+      {
+        "current" : 1,
+        "display" : "EEBC8EBB-1747-4179-8CB3-7038F756154C",
+        "spaces" : [
+          {
+            "id" : 1,
+            "type" : 0
+          }
+        ]
+      },
+      {
+        "current" : 15,
+        "display" : "7B3F9A98-7744-42D2-B35C-4C7E34D04CE5",
+        "spaces" : [
+          {
+            "id" : 15,
+            "type" : 0
+          }
+        ]
+      }
+    ],
+    "floating" : [
+
+    ],
+    "frontLimit" : 0,
+    "kept" : [
+
+    ],
+    "lastUsed" : {
+      "33" : 4,
+      "35" : 2,
+      "36" : 6,
+      "37" : 1
+    },
+    "limits" : {
+      "0-0-305419896" : 3,
+      "32341-2-66" : 3
+    },
+    "minimums" : {
+
+    },
+    "moves" : 9,
+    "on" : true,
+    "order" : {
+      "0-0-305419896" : [
+        33,
+        35,
+        37
+      ],
+      "32341-2-66" : [
+        36
+      ]
+    },
+    "pendingLayout" : {
+
+    },
+    "pinned" : {
+
+    },
+    "plans" : {
+      "0-0-305419896" : {
+        "area" : [
+          0,
+          31,
+          1920,
+          971
+        ],
+        "fits" : true,
+        "frames" : [
+          [
+            0,
+            31,
+            960,
+            971
+          ],
+          [
+            960,
+            31,
+            960,
+            486
+          ],
+          [
+            960,
+            517,
+            960,
+            485
+          ]
+        ],
+        "ids" : [
+          33,
+          35,
+          37
+        ],
+        "style" : "auto"
+      },
+      "32341-2-66" : {
+        "area" : [
+          1920,
+          31,
+          1920,
+          1049
+        ],
+        "fits" : true,
+        "frames" : [
+          [
+            1920,
+            31,
+            1920,
+            1049
+          ]
+        ],
+        "ids" : [
+          36
+        ],
+        "style" : "grid"
+      }
+    },
+    "preselected" : {
+
+    },
+    "sizes" : {
+
+    },
+    "spaceLayouts" : {
+      "0-0-305419896#1" : "auto",
+      "32341-2-66#15" : "grid"
+    },
+    "spacesSupported" : true,
+    "trees" : {
+
+    },
+    "waiting" : {
+      "0-0-305419896" : [
+
+      ],
+      "32341-2-66" : [
+
+      ]
+    },
+    "zoomed" : [
+
+    ]
+  },
+  "autoTileSetting" : true,
+  "config" : {
+    "error" : "",
+    "exists" : false,
+    "path" : "\/Users\/runner\/.config\/tessera\/tessera.toml",
+    "rules" : 0,
+    "warnings" : [
+
+    ]
+  },
+  "decorations" : {
+    "border" : false,
+    "dim" : false
+  },
+  "desktop" : 1,
+  "displays" : [
+    {
+      "frame" : [
+        0,
+        0,
+        1920,
+        1080
+      ],
+      "id" : "0-0-305419896",
+      "name" : "Apple Virtual",
+      "number" : 1,
+      "visible" : [
+        0,
+        31,
+        1920,
+        971
+      ]
+    },
+    {
+      "frame" : [
+        1920,
+        0,
+        1920,
+        1080
+      ],
+      "id" : "32341-2-66",
+      "name" : "Tessera Test Display",
+      "number" : 2,
+      "visible" : [
+        1920,
+        31,
+        1920,
+        1049
+      ]
+    }
+  ],
+  "failedKeys" : [
+
+  ],
+  "failedShortcuts" : [
+
+  ],
+  "focused" : 36,
+  "gap" : 0,
+  "hotkeys" : 58,
+  "layouts" : {
+    "32341-2-66" : "grid",
+    "x-display" : "columns"
+  },
+  "log" : [
+    "5:57:12 PM I Test hooks on",
+    "5:57:12 PM I Desktops (Spaces) supported",
+    "5:57:12 PM I Move 33 (com.apple.finder) from {{0, 31}, {1920, 970}} to {{0, 31}, {960, 971}}",
+    "5:57:12 PM I Move 36 (com.apple.TextEdit) from {{471, 196}, {656, 422}} to {{960, 31}, {960, 486}}",
+    "5:57:12 PM I Move 35 (com.apple.TextEdit) from {{371, 138}, {656, 422}} to {{960, 517}, {960, 485}}",
+    "5:57:12 PM I Move 37 (com.apple.TextEdit) from {{271, 81}, {656, 422}} to {{1919, 1079}, {656, 422}}",
+    "5:57:12 PM I Move 37 (com.apple.TextEdit) from {{1919, 1048}, {656, 422}} to {{-655, 1079}, {656, 422}}",
+    "5:57:12 PM I Window engine started",
+    "5:57:12 PM I Tessera 3.0.0 (11) started",
+    "5:57:12 PM I Command line tool: listening on \/tmp\/tessera-501.sock",
+    "5:57:22 PM I Test command: menu",
+    "5:57:26 PM I Shortcut: snap.nextDisplay",
+    "5:57:26 PM I Move 35 (com.apple.TextEdit) from {{960, 517}, {960, 485}} to {{960, 31}, {960, 486}}",
+    "5:57:26 PM I Move 37 (com.apple.TextEdit) from {{-655, 970}, {656, 422}} to {{960, 517}, {960, 485}}",
+    "5:57:26 PM I Move 36 (com.apple.TextEdit) from {{960, 31}, {960, 486}} to {{1920, 31}, {1920, 1049}}",
+    "5:57:29 PM I Shortcut: tile.nextLayout",
+    "5:57:31 PM I Shortcut: tile.nextLayout",
+    "5:57:32 PM I Shortcut: tile.nextLayout",
+    "5:57:35 PM I Test command: dump"
+  ],
+  "macEdgeTiling" : true,
+  "mode" : "main",
+  "modes" : [
+    "main"
+  ],
+  "path" : "\/Applications\/Tessera.app",
+  "picker" : {
+    "entries" : [
+
+    ],
+    "selection" : 0,
+    "showing" : false
+  },
+  "socket" : "\/tmp\/tessera-501.sock",
+  "trusted" : true,
+  "updates" : {
+    "automatic" : false,
+    "configured" : false,
+    "feed" : "",
+    "running" : false
+  },
+  "version" : "3.0.0 (11)",
+  "windows" : [
+    {
+      "app" : "com.apple.TextEdit",
+      "frame" : [
+        1920,
+        31,
+        1920,
+        1049
+      ],
+      "fullScreen" : false,
+      "id" : 36,
+      "screen" : "32341-2-66",
+      "spaces" : [
+        15
+      ],
+      "standard" : true,
+      "tiled" : true,
+      "waiting" : false
+    },
+    {
+      "app" : "com.apple.finder",
+      "frame" : [
+        0,
+        31,
+        960,
+        970
+      ],
+      "fullScreen" : false,
+      "id" : 33,
+      "screen" : "0-0-305419896",
+      "spaces" : [
+        1
+      ],
+      "standard" : true,
+      "tiled" : true,
+      "waiting" : false
+    },
+    {
+      "app" : "com.apple.TextEdit",
+      "frame" : [
+        960,
+        31,
+        960,
+        486
+      ],
+      "fullScreen" : false,
+      "id" : 35,
+      "screen" : "0-0-305419896",
+      "spaces" : [
+        1
+      ],
+      "standard" : true,
+      "tiled" : true,
+      "waiting" : false
+    },
+    {
+      "app" : "com.apple.TextEdit",
+      "frame" : [
+        960,
+        517,
+        960,
+        485
+      ],
+      "fullScreen" : false,
+      "id" : 37,
+      "screen" : "0-0-305419896",
+      "spaces" : [
+        1
+      ],
+      "standard" : true,
+      "tiled" : true,
+      "waiting" : false
+    }
+  ]
+}
