@@ -200,7 +200,8 @@ The docs are Markdown in `docs/`, written for users first: plain words, short se
 | --- | --- |
 | `docs/commands.md` | `python3 scripts/docs/commands.py`, from `CommandHelp.swift`, `SnapAction.swift` and `TextCommand.swift`. Don't edit it by hand. CI's quick job reports when it's out of date. |
 | `docs/images/*.svg` | `python3 scripts/docs/images.py` (layouts, snap keys and areas, the Tree layout, windows in front) |
-| `docs/images/*.png` | Screenshots from the real-Mac test, on the `tessera-ci` branch (`layout-7-windows-auto.png`, `menu.png`, `settings.png`, `picker.png`, `permission.png`, `v3-dim-border.png`), cropped |
+| `docs/images/hero-light.png`, `hero-dark.png` | `hero.yml` stages a real desktop on GitHub's Macs: the released Tessera tiling Safari, Chrome, TextEdit, Calendar, Finder and Terminal, on our own wallpaper (`scripts/ci/hero/`). It runs when those files change, or by hand. Then `python3 scripts/ci/hero/frame.py <shot> docs/images/hero-light.png` rounds the corners and adds the shadow. Shots are on the `hero-ci-<os>-<mode>` branches. |
+| `docs/images/*.png` (the rest) | Screenshots from the real-Mac test, on the `tessera-ci` branch (`menu.png`, `settings.png`, `picker.png`, `permission.png`, `v3-dim-border.png`), cropped |
 | Everything else | By hand |
 
 Pushes that change only docs skip the Mac jobs in CI.
