@@ -102,7 +102,11 @@ second="https://en.wikipedia.org/wiki/Tessellation"
 echo "second page: $second" > "$OUT/pages.txt"
 chrome() { limit 30 open -na "Google Chrome" --args --no-first-run --no-default-browser-check --new-window "$1"; sleep 8; }
 # Safari draws nothing on GitHub's macOS 26 Macs (it does on 15), so there Chrome shows both pages.
-if (( major >= 26 )); then chrome "$readme"; else limit 30 open -a Safari "$readme"; sleep 15; fi
+if (( major >= 26 )); then chrome "$readme"; first=com.google.Chrome; else limit 30 open -a Safari "$readme"; sleep 15; first=com.apple.Safari; fi
+# The jump to #readme lands with the README low in the window: scroll down so its icon and name sit at the top.
+/tmp/keys activate "$first"; sleep 1
+for i in 1 2 3 4 5 6; do /tmp/keys press "" 0x7D; sleep 0.3; done
+sleep 2
 shot 1-first-page
 [[ -d "/Applications/Google Chrome.app" ]] && chrome "$second"
 limit 30 open -a TextEdit "$WORK/Launch week.rtf"; sleep 3
