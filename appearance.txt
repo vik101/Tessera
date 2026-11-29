@@ -1,0 +1,6 @@
++ 20:54:53 local secs=120
++ 20:54:53 shift
++ 20:54:53 perl -e 'alarm shift; exec @ARGV' 120 swift scripts/ci/hero/appearance.swift light
+set light with SkyLight
+2026-11-29 20:54:56.192 defaults[1448:7876] 
+The domain/default pair of (kCFPreferencesAnyApplication, AppleInterfaceStyle) does not exist

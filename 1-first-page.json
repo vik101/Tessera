@@ -1,0 +1,23 @@
++ 20:55:57 local secs=10
++ 20:55:57 shift
++ 20:55:57 perl -e 'alarm shift; exec @ARGV' 10 /Applications/Tessera.app/Contents/Resources/bin/tessera list-windows --json
+[
+  {
+    "app-bundle-id" : "com.google.Chrome",
+    "app-name" : "Google Chrome",
+    "app-pid" : 1933,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : true,
+    "frame" : [
+      14,
+      45,
+      1892,
+      1021
+    ],
+    "state" : "tiled",
+    "window-id" : 45,
+    "window-title" : "GitHub - vik101\/Tessera · GitHub - Google Chrome"
+  }
+]
