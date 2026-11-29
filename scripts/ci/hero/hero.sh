@@ -105,7 +105,7 @@ chrome() { limit 30 open -na "Google Chrome" --args --no-first-run --no-default-
 if (( major >= 26 )); then chrome "$readme"; first=com.google.Chrome; else limit 30 open -a Safari "$readme"; sleep 15; first=com.apple.Safari; fi
 # The jump to #readme lands with the README low in the window: scroll down so its icon and name sit at the top.
 /tmp/keys activate "$first"; sleep 1
-for i in 1 2 3 4 5 6; do /tmp/keys press "" 0x7D; sleep 0.3; done
+for i in 1 2 3 4 5; do /tmp/keys press "" 0x7D; sleep 0.3; done
 sleep 2
 shot 1-first-page
 [[ -d "/Applications/Google Chrome.app" ]] && chrome "$second"
