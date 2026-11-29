@@ -26,7 +26,10 @@
 </p>
 
 <p align="center">
-  <img src="docs/images/hero-auto-tile.png" alt="Seven windows tiled by Tessera's Auto layout on one screen" width="860">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.png">
+    <img src="docs/images/hero-light.png" alt="A real Mac with six apps tiled by Tessera's Auto layout: Tessera on GitHub in Safari, Wikipedia in Chrome, a to-do list, Calendar, Finder and Terminal running the tessera tool" width="880">
+  </picture>
 </p>
 
 ## What it does

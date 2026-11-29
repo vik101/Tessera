@@ -2,7 +2,12 @@
 
 Auto-tile arranges every normal window on a screen so none overlap. Press **⌃⌥A** to turn it on or off. Each desktop on each screen keeps its own layout.
 
-<p align="center"><img src="images/hero-auto-tile.png" alt="Seven windows tiled by Auto on one screen, with the Auto layout picture in the middle" width="820"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/auto-tile-dark.png">
+    <img src="images/auto-tile-light.png" alt="Six apps tiled by Auto on one screen, with the picture Tessera shows when you switch layouts in the middle" width="820">
+  </picture>
+</p>
 
 ## The layouts
 
