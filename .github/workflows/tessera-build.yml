@@ -13,6 +13,8 @@ on:
       - scripts/docs/images.py
       - Casks/**
       - .github/workflows/launch-test.yml
+      - .github/workflows/hero.yml
+      - scripts/ci/hero/**
       - scripts/ci/launch-test.sh
       - scripts/ci/vdisplay.m
   workflow_dispatch:

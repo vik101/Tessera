@@ -1,0 +1,53 @@
+name: Hero screenshots
+
+# Stages a real desktop (real apps, real content, our own wallpaper) with the released Tessera tiling it,
+# in light and dark mode, for the README's top picture. Results go to the hero-ci-<os>-<mode> branches.
+# scripts/ci/hero/frame.py then crops, rounds and shadows the chosen shot into docs/images/.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/ci/hero/**
+      - .github/workflows/hero.yml
+
+permissions:
+  contents: write
+
+defaults:
+  run:
+    shell: bash
+
+concurrency:
+  group: hero
+  cancel-in-progress: true
+
+jobs:
+  hero:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, macos-15]
+        mode: [light, dark]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stage the desktop and take screenshots
+        continue-on-error: true
+        timeout-minutes: 18
+        run: ./scripts/ci/hero/hero.sh ${{ matrix.mode }} hero-results
+      - name: Publish results
+        if: always()
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p hero-results
+          echo "commit: ${GITHUB_SHA}" > hero-results/summary.txt
+          cd hero-results
+          git init -q -b "hero-ci-${{ matrix.os }}-${{ matrix.mode }}"
+          git config user.name "Tessera CI"
+          git config user.email "ci@users.noreply.github.com"
+          git add -A
+          git commit -qm "Hero screenshots for ${GITHUB_SHA} on ${{ matrix.os }}, ${{ matrix.mode }}"
+          git push -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "hero-ci-${{ matrix.os }}-${{ matrix.mode }}"
