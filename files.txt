@@ -1,0 +1,25 @@
+total 13112
+drwxr-xr-x  24 runner  staff      768 Nov 29 20:56 .
+drwxr-xr-x  17 runner  staff      544 Nov 29 20:54 ..
+-rw-r--r--   1 runner  staff      252 Nov 29 20:54 0-desktop.json
+-rw-r--r--@  1 runner  staff  2363380 Nov 29 20:54 0-desktop.png
+-rw-r--r--   1 runner  staff      544 Nov 29 20:55 1-first-page.json
+-rw-r--r--@  1 runner  staff   368026 Nov 29 20:55 1-first-page.png
+-rw-r--r--   1 runner  staff     1649 Nov 29 20:56 4-auto.json
+-rw-r--r--@  1 runner  staff   557065 Nov 29 20:56 4-auto.png
+-rw-r--r--   1 runner  staff     2038 Nov 29 20:56 5-auto.json
+-rw-r--r--@  1 runner  staff   715050 Nov 29 20:56 5-auto.png
+-rw-r--r--@  1 runner  staff   681071 Nov 29 20:56 6-auto-hud.png
+-rw-r--r--   1 runner  staff     2386 Nov 29 20:56 6-auto.json
+-rw-r--r--@  1 runner  staff   681541 Nov 29 20:56 6-auto.png
+-rw-r--r--   1 runner  staff     2387 Nov 29 20:56 6-main-and-side.json
+-rw-r--r--@  1 runner  staff   578705 Nov 29 20:56 6-main-and-side.png
+-rw-r--r--   1 runner  staff     2779 Nov 29 20:56 7-auto.json
+-rw-r--r--@  1 runner  staff   706270 Nov 29 20:56 7-auto.png
+-rw-r--r--   1 runner  staff      164 Nov 29 20:54 appearance.txt
+-rw-r--r--   1 runner  staff        0 Nov 29 20:56 files.txt
+-rw-r--r--   1 runner  staff        0 Nov 29 20:55 keys-build.txt
+-rw-r--r--   1 runner  staff       76 Nov 29 20:55 pages.txt
+-rw-r--r--   1 runner  staff        0 Nov 29 20:55 press-button-build.txt
+-rw-r--r--   1 runner  staff      612 Nov 29 20:54 screen.txt
+-rw-r--r--   1 runner  staff      199 Nov 29 20:54 system.txt

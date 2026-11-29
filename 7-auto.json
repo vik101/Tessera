@@ -1,0 +1,131 @@
++ 20:56:35 local secs=10
++ 20:56:35 shift
++ 20:56:35 perl -e 'alarm shift; exec @ARGV' 10 /Applications/Tessera.app/Contents/Resources/bin/tessera list-windows --json
+[
+  {
+    "app-bundle-id" : "com.apple.ActivityMonitor",
+    "app-name" : "Activity Monitor",
+    "app-pid" : 4080,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : true,
+    "frame" : [
+      1160,
+      39,
+      746,
+      506
+    ],
+    "state" : "tiled",
+    "window-id" : 78,
+    "window-title" : "Activity Monitor – My Processes"
+  },
+  {
+    "app-bundle-id" : "com.apple.Terminal",
+    "app-name" : "Terminal",
+    "app-pid" : 3104,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      584,
+      39,
+      564,
+      497
+    ],
+    "state" : "tiled",
+    "window-id" : 74,
+    "window-title" : "runner — tessera — tessera.command — 77×33"
+  },
+  {
+    "app-bundle-id" : "com.apple.finder",
+    "app-name" : "Finder",
+    "app-pid" : 1546,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      1440,
+      557,
+      466,
+      509
+    ],
+    "state" : "tiled",
+    "window-id" : 69,
+    "window-title" : "Applications"
+  },
+  {
+    "app-bundle-id" : "com.apple.iCal",
+    "app-name" : "Calendar",
+    "app-pid" : 2726,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      777,
+      557,
+      651,
+      509
+    ],
+    "state" : "tiled",
+    "window-id" : 67,
+    "window-title" : "Calendar"
+  },
+  {
+    "app-bundle-id" : "com.apple.TextEdit",
+    "app-name" : "TextEdit",
+    "app-pid" : 2584,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      606,
+      557,
+      159,
+      509
+    ],
+    "state" : "tiled",
+    "window-id" : 60,
+    "window-title" : "Launch week.rtf"
+  },
+  {
+    "app-bundle-id" : "com.google.Chrome",
+    "app-name" : "Google Chrome",
+    "app-pid" : 2331,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      14,
+      39,
+      558,
+      506
+    ],
+    "state" : "tiled",
+    "window-id" : 48,
+    "window-title" : "Tessellation - Wikipedia - Google Chrome"
+  },
+  {
+    "app-bundle-id" : "com.apple.Safari",
+    "app-name" : "Safari",
+    "app-pid" : 2015,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      14,
+      557,
+      580,
+      509
+    ],
+    "state" : "tiled",
+    "window-id" : 43,
+    "window-title" : "GitHub - vik101\/Tessera · GitHub"
+  }
+]

@@ -1,0 +1,8 @@
++ 20:54:24 sw_vers
+ProductName:		macOS
+ProductVersion:		15.8.2
+BuildVersion:		24H232
++ 20:54:24 uname -m
+arm64
++ 20:54:25 grep -i -E 'resolution|retina'
++ 20:54:25 system_profiler SPDisplaysDataType

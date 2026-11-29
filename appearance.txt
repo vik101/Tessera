@@ -1,0 +1,5 @@
++ 20:54:39 local secs=120
++ 20:54:39 shift
++ 20:54:39 perl -e 'alarm shift; exec @ARGV' 120 swift scripts/ci/hero/appearance.swift dark
+set dark with SkyLight
+Dark

@@ -1,0 +1,16 @@
++ 20:54:26 local secs=120
++ 20:54:26 shift
++ 20:54:26 perl -e 'alarm shift; exec @ARGV' 120 swift scripts/ci/hero/screen.swift
+mode 800x600 points, 800x600 pixels
+mode 960x540 points, 960x540 pixels
+mode 1024x576 points, 1024x576 pixels
+mode 1024x768 points, 1024x768 pixels
+mode 1280x720 points, 1280x720 pixels
+mode 1280x960 points, 1280x960 pixels
+mode 1344x756 points, 1344x756 pixels
+mode 1344x1008 points, 1344x1008 pixels
+mode 1600x900 points, 1600x900 pixels
+mode 1600x1200 points, 1600x1200 pixels
+mode 1920x1080 points, 1920x1080 pixels
+chose 1920x1080 points, 1920x1080 pixels: 0
+now (1920.0, 1080.0)

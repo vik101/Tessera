@@ -1,0 +1,4 @@
++ 20:54:49 local secs=10
++ 20:54:49 shift
++ 20:54:49 perl -e 'alarm shift; exec @ARGV' 10 /Applications/Tessera.app/Contents/Resources/bin/tessera list-windows --json
+tessera: Tessera isn't running (or is older than 3.0). Open Tessera, then try again.

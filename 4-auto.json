@@ -1,0 +1,77 @@
++ 20:56:49 local secs=10
++ 20:56:49 shift
++ 20:56:49 perl -e 'alarm shift; exec @ARGV' 10 /Applications/Tessera.app/Contents/Resources/bin/tessera list-windows --json
+[
+  {
+    "app-bundle-id" : "com.apple.Terminal",
+    "app-name" : "Terminal",
+    "app-pid" : 3104,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      966,
+      559,
+      935,
+      497
+    ],
+    "state" : "tiled",
+    "window-id" : 74,
+    "window-title" : "runner — tessera — tessera.command — 130×33"
+  },
+  {
+    "app-bundle-id" : "com.apple.finder",
+    "app-name" : "Finder",
+    "app-pid" : 1546,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      14,
+      559,
+      940,
+      507
+    ],
+    "state" : "tiled",
+    "window-id" : 69,
+    "window-title" : "Applications"
+  },
+  {
+    "app-bundle-id" : "com.apple.TextEdit",
+    "app-name" : "TextEdit",
+    "app-pid" : 2584,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      966,
+      39,
+      940,
+      508
+    ],
+    "state" : "tiled",
+    "window-id" : 60,
+    "window-title" : "Launch week.rtf"
+  },
+  {
+    "app-bundle-id" : "com.apple.Safari",
+    "app-name" : "Safari",
+    "app-pid" : 2015,
+    "desktop" : 1,
+    "display-name" : "Apple Virtual",
+    "display-number" : 1,
+    "focused" : false,
+    "frame" : [
+      14,
+      39,
+      940,
+      508
+    ],
+    "state" : "tiled",
+    "window-id" : 43,
+    "window-title" : "GitHub - vik101\/Tessera · GitHub"
+  }
+]
