@@ -1,0 +1,361 @@
+{
+ "autoTile": {
+  "crowded": [],
+  "currentLayouts": {
+   "0-0-305419896": "mainAndSide"
+  },
+  "currentSpaces": [
+   "1:1"
+  ],
+  "desktops": [
+   {
+    "current": 1,
+    "display": "EEBC8EBB-1747-4179-8CB3-7038F756154C",
+    "spaces": [
+     {
+      "id": 1,
+      "type": 0
+     },
+     {
+      "id": 53,
+      "type": 0
+     }
+    ]
+   }
+  ],
+  "floating": [],
+  "frontLimit": -1,
+  "kept": [],
+  "lastUsed": {
+   "37": 198,
+   "38": 123,
+   "39": 177,
+   "44": 201,
+   "50": 199,
+   "56": 130,
+   "59": 200
+  },
+  "limits": {
+   "0-0-305419896": 0
+  },
+  "minimums": {
+   "37": "{115, 46}",
+   "38": "{115, 46}",
+   "39": "{115, 46}",
+   "44": "{177, 124}",
+   "50": "{501, 252}",
+   "56": "{574, 240}",
+   "59": "{500, 375}"
+  },
+  "moves": 740,
+  "on": false,
+  "order": {},
+  "pendingLayout": {},
+  "pinned": {},
+  "plans": {},
+  "preselected": {},
+  "sizes": {},
+  "spaceLayouts": {
+   "0-0-305419896#1": "mainAndSide",
+   "0-0-305419896#44": "columns",
+   "0-0-305419896#53": "rows"
+  },
+  "spacesSupported": true,
+  "trees": {},
+  "waiting": {},
+  "zoomed": []
+ },
+ "autoTileSetting": false,
+ "config": {
+  "error": "",
+  "exists": false,
+  "path": "/Users/runner/.config/tessera/tessera.toml",
+  "rules": 0,
+  "warnings": []
+ },
+ "decorations": {
+  "border": false,
+  "dim": false
+ },
+ "desktop": 1,
+ "displays": [
+  {
+   "frame": [
+    0,
+    0,
+    1920,
+    1080
+   ],
+   "id": "0-0-305419896",
+   "name": "Apple Virtual",
+   "number": 1,
+   "visible": [
+    0,
+    31,
+    1920,
+    971
+   ]
+  }
+ ],
+ "failedKeys": [],
+ "failedShortcuts": [],
+ "focused": 44,
+ "gap": 0,
+ "hotkeys": 58,
+ "layouts": {
+  "0-0-305419896": "mainAndSide"
+ },
+ "log": [
+  "5:44:37\u202fPM I Move 50 (com.apple.finder) from {{753, 31}, {501, 971}} to {{1919, 1079}, {501, 971}}",
+  "5:44:37\u202fPM I Move 56 (com.apple.Safari) from {{1113, 31}, {574, 971}} to {{1919, 1079}, {574, 971}}",
+  "5:44:37\u202fPM I Move 38 (com.apple.TextEdit) from {{1526, 31}, {197, 971}} to {{1919, 1079}, {197, 971}}",
+  "5:44:37\u202fPM I Move 44 (com.apple.Terminal) from {{1723, 31}, {198, 964}} to {{1919, 1079}, {198, 964}}",
+  "5:44:38\u202fPM I Link: import-settings",
+  "5:44:38\u202fPM I Settings imported",
+  "5:44:39\u202fPM I Move 56 (com.apple.Safari) from {{1919, 950}, {574, 971}} to {{1280, 31}, {640, 971}}",
+  "5:44:39\u202fPM I Move 39 (com.apple.TextEdit) from {{1280, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:44:42\u202fPM I Move 50 (com.apple.finder) from {{1919, 950}, {501, 971}} to {{0, 31}, {640, 971}}",
+  "5:44:42\u202fPM I Move 59 (com.google.Chrome) from {{-0, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:44:44\u202fPM I Move 59 (com.google.Chrome) from {{1919, 961}, {640, 971}} to {{640, 31}, {640, 971}}",
+  "5:44:44\u202fPM I Move 37 (com.apple.TextEdit) from {{640, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:44:46\u202fPM I Move 44 (com.apple.Terminal) from {{1919, 970}, {198, 964}} to {{0, 31}, {640, 971}}",
+  "5:44:46\u202fPM I Move 50 (com.apple.finder) from {{0, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:44:49\u202fPM I Test command: dump",
+  "5:44:50\u202fPM I Test command: dump",
+  "5:44:51\u202fPM I Link: import-settings",
+  "5:44:51\u202fPM I Settings imported",
+  "5:44:52\u202fPM I Move 37 (com.apple.TextEdit) from {{1919, 970}, {640, 971}} to {{1280, 31}, {640, 971}}",
+  "5:44:52\u202fPM I Move 56 (com.apple.Safari) from {{1280, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:44:54\u202fPM I Move 50 (com.apple.finder) from {{1919, 950}, {640, 971}} to {{640, 31}, {640, 971}}",
+  "5:44:54\u202fPM I Move 59 (com.google.Chrome) from {{640, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:44:56\u202fPM I Move 59 (com.google.Chrome) from {{1919, 961}, {640, 971}} to {{0, 31}, {640, 971}}",
+  "5:44:56\u202fPM I Move 44 (com.apple.Terminal) from {{0, 31}, {639, 964}} to {{1919, 1079}, {639, 964}}",
+  "5:44:58\u202fPM I Move 44 (com.apple.Terminal) from {{1919, 970}, {639, 964}} to {{1280, 31}, {640, 971}}",
+  "5:44:58\u202fPM I Move 37 (com.apple.TextEdit) from {{1280, 31}, {640, 971}} to {{1919, 1079}, {640, 971}}",
+  "5:45:01\u202fPM I Test command: dump",
+  "5:45:02\u202fPM I Test command: dump",
+  "5:45:03\u202fPM I Test command: set:frontLimit=none",
+  "5:45:03\u202fPM I Move 59 (com.google.Chrome) from {{0, 31}, {640, 971}} to {{0, 31}, {359, 971}}",
+  "5:45:03\u202fPM I Move 50 (com.apple.finder) from {{640, 31}, {640, 971}} to {{359, 31}, {360, 971}}",
+  "5:45:03\u202fPM I Move 44 (com.apple.Terminal) from {{1280, 31}, {639, 964}} to {{719, 31}, {197, 971}}",
+  "5:45:03\u202fPM I Move 37 (com.apple.TextEdit) from {{1919, 970}, {640, 971}} to {{916, 31}, {197, 971}}",
+  "5:45:03\u202fPM I Move 39 (com.apple.TextEdit) from {{1919, 970}, {640, 971}} to {{1113, 31}, {197, 971}}",
+  "5:45:03\u202fPM I Move 56 (com.apple.Safari) from {{1919, 950}, {640, 971}} to {{1310, 31}, {413, 971}}",
+  "5:45:03\u202fPM I Move 38 (com.apple.TextEdit) from {{1919, 970}, {197, 971}} to {{1723, 31}, {197, 971}}",
+  "5:45:04\u202fPM I Shortcut: layout.mainAndSide",
+  "5:45:04\u202fPM I Move 59 (com.google.Chrome) from {{-0, 31}, {500, 971}} to {{0, 31}, {960, 971}}",
+  "5:45:04\u202fPM I Move 50 (com.apple.finder) from {{359, 31}, {501, 971}} to {{960, 31}, {960, 252}}",
+  "5:45:04\u202fPM I Move 44 (com.apple.Terminal) from {{719, 31}, {198, 964}} to {{960, 283}, {960, 124}}",
+  "5:45:04\u202fPM I Move 37 (com.apple.TextEdit) from {{916, 31}, {197, 971}} to {{960, 407}, {960, 118}}",
+  "5:45:04\u202fPM I Move 39 (com.apple.TextEdit) from {{1113, 31}, {197, 971}} to {{960, 525}, {960, 119}}",
+  "5:45:04\u202fPM I Move 56 (com.apple.Safari) from {{1310, 31}, {574, 971}} to {{960, 644}, {960, 240}}",
+  "5:45:04\u202fPM I Move 38 (com.apple.TextEdit) from {{1723, 31}, {197, 971}} to {{960, 884}, {960, 118}}",
+  "5:45:06\u202fPM I Test command: dump",
+  "5:45:07\u202fPM I Test command: dump",
+  "5:45:07\u202fPM I Shortcut: tile.toggleAutoTile",
+  "5:45:08\u202fPM I Test command: dump",
+  "5:45:09\u202fPM I Shortcut: tile.toggleAutoTile",
+  "5:45:09\u202fPM I Move 44 (com.apple.Terminal) from {{960, 283}, {961, 124}} to {{0, 31}, {960, 971}}",
+  "5:45:09\u202fPM I Move 59 (com.google.Chrome) from {{-0, 31}, {960, 971}} to {{960, 31}, {960, 269}}",
+  "5:45:09\u202fPM I Move 50 (com.apple.finder) from {{960, 31}, {960, 252}} to {{960, 300}, {960, 181}}",
+  "5:45:09\u202fPM I Move 37 (com.apple.TextEdit) from {{960, 407}, {960, 118}} to {{960, 481}, {960, 116}}",
+  "5:45:09\u202fPM I Move 39 (com.apple.TextEdit) from {{960, 525}, {960, 119}} to {{960, 597}, {960, 117}}",
+  "5:45:09\u202fPM I Move 38 (com.apple.TextEdit) from {{960, 884}, {960, 118}} to {{960, 714}, {960, 116}}",
+  "5:45:09\u202fPM I Move 56 (com.apple.Safari) from {{960, 644}, {960, 240}} to {{960, 830}, {960, 172}}",
+  "5:45:11\u202fPM I Test command: dump",
+  "5:45:12\u202fPM I Test command: dump",
+  "5:45:12\u202fPM I Shortcut: tile.toggleAutoTile",
+  "5:45:13\u202fPM I Test command: dump"
+ ],
+ "macEdgeTiling": false,
+ "mode": "main",
+ "modes": [
+  "main"
+ ],
+ "path": "/Users/runner/work/Tessera/Tessera/build/debug/Tessera.app",
+ "picker": {
+  "entries": [
+   {
+    "app": "Google Chrome",
+    "id": 59,
+    "inFront": true,
+    "number": 1
+   },
+   {
+    "app": "Finder",
+    "id": 50,
+    "inFront": true,
+    "number": 2
+   },
+   {
+    "app": "TextEdit",
+    "id": 39,
+    "inFront": true,
+    "number": 3
+   },
+   {
+    "app": "TextEdit",
+    "id": 37,
+    "inFront": false,
+    "number": 4
+   },
+   {
+    "app": "Safari",
+    "id": 56,
+    "inFront": false,
+    "number": 5
+   },
+   {
+    "app": "TextEdit",
+    "id": 38,
+    "inFront": false,
+    "number": 6
+   },
+   {
+    "app": "Terminal",
+    "id": 44,
+    "inFront": false,
+    "number": 7
+   }
+  ],
+  "selection": 3,
+  "showing": false
+ },
+ "socket": "/tmp/tessera-501.sock",
+ "trusted": true,
+ "updates": {
+  "automatic": false,
+  "configured": false,
+  "feed": "",
+  "running": false
+ },
+ "version": "3.0.0 (11)",
+ "windows": [
+  {
+   "app": "com.apple.Terminal",
+   "frame": [
+    0,
+    31,
+    961,
+    964
+   ],
+   "fullScreen": false,
+   "id": 44,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  },
+  {
+   "app": "com.google.Chrome",
+   "frame": [
+    960,
+    31,
+    960,
+    375
+   ],
+   "fullScreen": false,
+   "id": 59,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  },
+  {
+   "app": "com.apple.finder",
+   "frame": [
+    960,
+    300,
+    960,
+    252
+   ],
+   "fullScreen": false,
+   "id": 50,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  },
+  {
+   "app": "com.apple.TextEdit",
+   "frame": [
+    960,
+    481,
+    960,
+    116
+   ],
+   "fullScreen": false,
+   "id": 37,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  },
+  {
+   "app": "com.apple.TextEdit",
+   "frame": [
+    960,
+    597,
+    960,
+    117
+   ],
+   "fullScreen": false,
+   "id": 39,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  },
+  {
+   "app": "com.apple.TextEdit",
+   "frame": [
+    960,
+    714,
+    960,
+    116
+   ],
+   "fullScreen": false,
+   "id": 38,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  },
+  {
+   "app": "com.apple.Safari",
+   "frame": [
+    960,
+    762,
+    960,
+    240
+   ],
+   "fullScreen": false,
+   "id": 56,
+   "screen": "",
+   "spaces": [
+    1
+   ],
+   "standard": true,
+   "tiled": false,
+   "waiting": false
+  }
+ ]
+}
