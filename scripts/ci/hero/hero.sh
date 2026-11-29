@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Stages a real desktop for the README's hero picture: the released Tessera tiling real apps with real
-# content (Tessera on GitHub, a Wikipedia page, a to-do list, Finder, Activity Monitor, Terminal running
+# content (Tessera on GitHub, a Wikipedia page, a to-do list, Calendar, Finder, Terminal running
 # the tessera tool), on our own wallpaper, with gaps and the focus border. Saves screenshots as windows
 # come and go. Used by .github/workflows/hero.yml. Nothing here is mocked: every pixel is a real app.
 #
@@ -35,20 +35,23 @@ for db in "/Library/Application Support/com.apple.TCC/TCC.db" "$HOME/Library/App
   sudo sqlite3 "$db" "INSERT OR REPLACE INTO access (service, client, client_type, auth_value, auth_reason, auth_version, csreq, policy_id, indirect_object_identifier_type, indirect_object_identifier, indirect_object_code_identity, flags, last_modified) VALUES ('kTCCServiceAccessibility', '$BUNDLE', 0, 2, 4, 1, NULL, NULL, 0, 'UNUSED', NULL, 0, $(date +%s));" || true
 done
 
-# --- The look: light or dark, our own wallpaper, the Dock tucked away, Finder in icon view.
+# --- The look: a roomy (Retina if offered) screen, light or dark, our own wallpaper, the Dock tucked away.
+limit 120 swift scripts/ci/hero/screen.swift > "$OUT/screen.txt" 2>&1
 python3 -m pip install --quiet --break-system-packages pillow numpy 2>/dev/null || python3 -m pip install --quiet pillow numpy
-python3 scripts/ci/hero/wallpaper.py "$MODE" "$WORK/wallpaper.png" 2560 1440
-if [[ "$MODE" == dark ]]; then defaults write -g AppleInterfaceStyle -string Dark; else defaults delete -g AppleInterfaceStyle 2>/dev/null; fi
-cat > "$WORK/theme.swift" <<'SWIFT'
-import Foundation
-DistributedNotificationCenter.default().postNotificationName(.init("AppleInterfaceThemeChangedNotification"), object: nil, userInfo: nil, deliverImmediately: true)
-SWIFT
-limit 120 swift "$WORK/theme.swift"
+python3 scripts/ci/hero/wallpaper.py "$MODE" "$WORK/wallpaper.png" 2880 1800
+dark=false; [[ "$MODE" == dark ]] && dark=true
+if [[ $dark == true ]]; then defaults write -g AppleInterfaceStyle -string Dark; else defaults delete -g AppleInterfaceStyle 2>/dev/null; fi
+# Not System Events: on a Mac that hasn't allowed it, macOS would show a permission prompt in the picture.
+limit 120 swift scripts/ci/hero/appearance.swift "$MODE" > "$OUT/appearance.txt" 2>&1
+defaults read -g AppleInterfaceStyle >> "$OUT/appearance.txt" 2>&1
 limit 120 swift scripts/ci/hero/set-wallpaper.swift "$WORK/wallpaper.png"
 defaults write com.apple.dock autohide -bool true
 defaults write com.apple.finder FXPreferredViewStyle -string icnv
 defaults write com.apple.finder ShowStatusBar -bool false
+defaults write com.apple.TextEdit ShowRuler -bool false
 killall Dock Finder SystemUIServer 2>/dev/null
+# Chrome came from Homebrew on this Mac and still carries the download mark: clear it so no prompt shows.
+[[ -d "/Applications/Google Chrome.app" ]] && sudo xattr -dr com.apple.quarantine "/Applications/Google Chrome.app"
 sleep 5
 shot 0-desktop
 
@@ -88,13 +91,15 @@ done
 COMMAND
 chmod +x "$WORK/tessera.command"
 
-limit 30 open -a Safari "https://github.com/vik101/Tessera"; sleep 6
+# Safari first, with time to load: a big page in a brand-new Safari can take a while.
+limit 30 open -a Safari "https://github.com/vik101/Tessera"; sleep 15
+shot 1-safari
 if [[ -d "/Applications/Google Chrome.app" ]]; then
-  limit 30 open -na "Google Chrome" --args --no-first-run --no-default-browser-check --new-window "https://en.wikipedia.org/wiki/Tessellation"; sleep 6
+  limit 30 open -na "Google Chrome" --args --no-first-run --no-default-browser-check --new-window "https://en.wikipedia.org/wiki/Tessellation"; sleep 8
 fi
 limit 30 open -a TextEdit "$WORK/Launch week.rtf"; sleep 3
+limit 30 open -a Calendar; sleep 6
 limit 30 open /System/Applications; sleep 3
-limit 30 open -a "Activity Monitor"; sleep 3
 limit 30 open -a Terminal "$WORK/tessera.command"; sleep 10
 shot 6-auto
 
@@ -108,10 +113,10 @@ shot 6-main-and-side
 limit 10 "$CLI" layout auto; sleep 4
 
 # One more app, then fewer.
-limit 30 open -a Calendar; sleep 8
+limit 30 open -a "Activity Monitor"; sleep 6
 shot 7-auto
-pkill -x Calendar; sleep 4
-pkill -x "Activity Monitor"; sleep 5
+pkill -x "Activity Monitor"; sleep 4
+pkill -x Calendar; sleep 5
 shot 5-auto
 pkill -x "Google Chrome"; sleep 5
 shot 4-auto
